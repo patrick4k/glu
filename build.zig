@@ -81,7 +81,7 @@ pub fn build(b: *std.Build) void {
                 .{ .name = "glu", .module = mod },
             },
         }),
-        .use_llvm = true,
+        // .use_llvm = true, // enable for LLDB debugging
     });
 
     // This declares intent for the executable to be installed into the
